@@ -1,0 +1,19 @@
+# Секреты и локальные артефакты — не коммитить
+.env
+config.json
+
+# Логи и состояние
+*.log
+data/
+state_store.db/
+
+# Ключи и сертификаты
+*.key
+*.pem
+*.p12
+*.crt
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
